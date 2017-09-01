@@ -23,6 +23,7 @@ targetId              |string           | Set to the id of the element that shou
 _**`handleMutations(array mutationRecord[], MutationObserver observer)`**_
 
 **Description**: Action method acting as the callback function for observed elements.
+
 **Parameters**:
 `mutationRecords` - [mutationRecord](https://developer.mozilla.org/en-US/docs/Web/API/MutationRecord)
 `MutationObserver` - [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver)
