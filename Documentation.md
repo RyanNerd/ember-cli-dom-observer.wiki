@@ -1,4 +1,4 @@
-# Documentation for ember-cli-dom-observer
+# ember-cli-dom-observer
 
 Implementation of [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) / [DOM Mutation Observers](http://dom.spec.whatwg.org/#mutation-observers) as an Ember component.
 
