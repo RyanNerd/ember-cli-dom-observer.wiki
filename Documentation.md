@@ -74,7 +74,7 @@ export default Component.extend(
     {
       let self = this;
       mutations.forEach(function (mutation) {
-        // Is the change to the element is a change in the observed attribute?
+        // Is the change to the element a change in the observed attribute?
         if (mutation.type === 'attributes') {
           // Get the style attribute for the element
           let target = mutation.target;
