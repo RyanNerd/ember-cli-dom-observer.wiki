@@ -55,7 +55,6 @@ _**`handleMutations(array mutationRecord[], MutationObserver observer)`**_
 ```javascript
 import { isBlank } from '@ember/utils';
 import Component from '@ember/component';
-import layout from '../templates/components/example-mutation';
 
 export default Component.extend(
 {
