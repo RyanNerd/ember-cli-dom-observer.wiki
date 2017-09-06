@@ -53,7 +53,6 @@ _**`handleMutations(array mutationRecord[], MutationObserver observer)`**_
 ```
 
 ```javascript
-import { isBlank } from '@ember/utils';
 import Component from '@ember/component';
 
 export default Component.extend(
