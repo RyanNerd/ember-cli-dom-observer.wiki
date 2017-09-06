@@ -91,7 +91,7 @@ export default Component.extend(
           }
 
           // Is the width of element more than 250px?
-          if (width > 250) {
+          if (width > 250 && target.style.backgroundColor !== "blue") {
               target.style.backgroundColor = "blue";
               
               // Clear the observer queued records. FireFox will hang from recursion if we don't.             
